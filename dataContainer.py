@@ -32,16 +32,16 @@ res_list = []
 res_list1 = []
 
 
-# 全部处理
-def bqhlist(arr):
-    for item in arr:
-        if isinstance(item, list) and len(arr) > 0:
-            bqhlist(item)
+# 全部处理 扁平化处理列表
+def flattening_treatment_list(arr):
+    for ele in arr:
+        if isinstance(ele, list) and len(arr) > 0:
+            flattening_treatment_list(ele)
         else:
-            res_list.append(item)
+            res_list.append(ele)
 
 
-bqhlist(input_list)
+flattening_treatment_list(input_list)
 print(f'第四题：列表嵌套扁平化\n{res_list}')
 
 # 只处理一层
