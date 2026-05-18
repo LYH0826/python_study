@@ -67,3 +67,39 @@ class Product:
     @product_price.setter
     def product_price(self, price):
         self.__product_price = price
+
+
+class CartItem:
+    __number: int
+    __product: Product
+    __total_price: float
+
+    def __int__(self, product: Product, num):
+        self.__product = product
+        self.__number = num
+        self.__total_price = self.__product.product_price() * self.__number
+
+    @property
+    def total_price(self):
+        return self.__total_price
+
+    @property
+    def number(self):
+        return self.__number
+
+    @number.setter
+    def number(self, value):
+        self.__number = value
+        self.__total_price = self.__product.product_price() * self.__number
+
+
+class ShoppingCart:
+    __cart_item_dict: dict
+
+    def __int__(self):
+        __cart_item_dict = {}
+
+    def add_item(self, product: Product, num: int):
+        cart_item = CartItem(product, num)
+        # if (self.__cart_item_dict.)
+        self.__cart_item_dict[product.product_name] = cart_item
