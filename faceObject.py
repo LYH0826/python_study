@@ -39,7 +39,29 @@ class GuessNumber:
         else:
             print(f"恭喜！猜对了！一共猜了{count}次")
 
-start = input("请输入猜字范围（开始）: ")
-end = input("请输入猜字范围（结束）: ")
-guess = GuessNumber(start, end)
-guess.run()
+def guess_game_run():
+    start = input("请输入猜字范围（开始）: ")
+    end = input("请输入猜字范围（结束）: ")
+    guess = GuessNumber(start, end)
+    guess.run()
+
+class Product:
+    def __init__(self, name, price):
+        self.__product_name = name
+        self.__product_price = price
+
+    @property
+    def product_name(self):
+        return self.__product_name
+
+    @product_name.setter
+    def product_name(self, name):
+        self.__product_name = name
+
+    @property
+    def product_price(self):
+        return self.__product_price
+
+    @product_price.setter
+    def product_price(self, price):
+        self.__product_price = price
