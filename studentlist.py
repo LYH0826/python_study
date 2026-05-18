@@ -1,6 +1,8 @@
 studentList = []
 print(dict)
-def main(excellent_score = 80, pass_score = 60):
+
+
+def main(excellent_score=80, pass_score=60):
     print("====学生成绩统计分析系统====")
     while True:
         result = input("请录入学生成绩（输入q结束录入）：")
@@ -32,5 +34,6 @@ def main(excellent_score = 80, pass_score = 60):
     pass_percent = pass_student / studentList_len * 100
     print(f'2. 这份成绩中，优秀人数为：{excellent_student}，优秀率为{excellent_percent:.2f}%')
     print(f'3. 这份成绩中，合格人数为：{pass_student}，合格率为{pass_percent:.2f}%')
+
 
 main()

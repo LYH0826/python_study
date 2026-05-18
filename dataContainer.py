@@ -1,10 +1,10 @@
 # 列表去重并排序
 input_nums = [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5]
 set_nums = set(input_nums)
-print(f'第一题：列表去重并排序\n{sorted( set_nums)}\n')
+print(f'第一题：列表去重并排序\n{sorted(set_nums)}\n')
 
 # 统计单词出现次数
-input_str =  "Hello world hello Python hello"
+input_str = "Hello world hello Python hello"
 word_list = input_str.split(' ')
 str_dict = {}
 for word in word_list:
@@ -27,9 +27,11 @@ for key, value in input_dict2.items():
 print(f'第三题：两个字典合并\n{union_dict}\n')
 
 # 列表嵌套扁平化 只处理一层嵌套
-input_list =  [1, [2, 3], 4, [5, 6, 7], 8, [9 , 10 , [11, 12], 13]]
+input_list = [1, [2, 3], 4, [5, 6, 7], 8, [9, 10, [11, 12], 13]]
 res_list = []
 res_list1 = []
+
+
 # 全部处理
 def bqhlist(arr):
     for item in arr:
@@ -37,6 +39,8 @@ def bqhlist(arr):
             bqhlist(item)
         else:
             res_list.append(item)
+
+
 bqhlist(input_list)
 print(f'第四题：列表嵌套扁平化\n{res_list}')
 

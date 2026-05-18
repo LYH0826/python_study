@@ -28,10 +28,10 @@ class GuessNumber:
                 user_num = input("请重新输入数字：")
                 continue
             count += 1
-            if  int(user_num) == answer:
+            if int(user_num) == answer:
                 break
             elif int(user_num) < answer:
-                 user_num = input("小了，请继续：")
+                user_num = input("小了，请继续：")
             else:
                 user_num = input("大了，请继续：")
         if count == 1:
@@ -39,11 +39,13 @@ class GuessNumber:
         else:
             print(f"恭喜！猜对了！一共猜了{count}次")
 
+
 def guess_game_run():
     start = input("请输入猜字范围（开始）: ")
     end = input("请输入猜字范围（结束）: ")
     guess = GuessNumber(start, end)
     guess.run()
+
 
 class Product:
     def __init__(self, name, price):
